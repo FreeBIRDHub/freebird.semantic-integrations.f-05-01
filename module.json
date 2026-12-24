@@ -1,0 +1,54 @@
+{
+  "module_id": "freebird.semantic-integrations.f-05-01",
+  "module_type": "semantic_integrations",
+  "dependency_types": {
+    "references": [
+      "freebird.non-reference-definitions.finrep",
+      "freebird.reference-definitions.shared",
+      "freebird.semantic-integrations.shared"
+    ],
+    "derived_from": []
+  },
+  "source_repo": "",
+  "source_commit": "",
+  "notes": [
+    "Report-scoped semantic mapping assignments for f-05-01.",
+    "v1.1.0 (2026-12-23): the content of freebird.semantic-integrations.f-05-01-ecb v1.0.0 (commit 9e51bbfb80cdc7e504cea83dbc7f794d6d9f08b4), which the BIRD release REL_RD20260301_CT202610291646 generated and freebird.workspace.finrep-all pins, published under this module's own name. Every artefact is byte-identical to that commit; dependencies on renamed modules name them without the -ecb suffix. It replaces this module's earlier content (v1.0.0, commit 58ca62d1aa182fb997054f26232c27ac997e5611, from the eil67 line), which only freebird.report-release.corep_finrep, now archived, pinned. Its 13 EBA mapping_to_cube assignments for F 05.01, which the BirdBench demo also pinned, are published unchanged in freebird.semantic-integration-extensions.f-05-01 v1.0.0. freebird.semantic-integrations.f-05-01-ecb is archived."
+  ],
+  "artefacts": [
+    {
+      "source_file": "artefacts/smcubes_artefacts/mapping_to_cube.csv",
+      "output_file": "artefacts/smcubes_artefacts/mapping_to_cube.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "mapping_to_cube",
+      "row_selector": "rows selected by report-scoped mapping identifier",
+      "rows_expected": 1,
+      "rows_written": 1,
+      "sha256": "51dca6cee48e7432649bb355d79282f649ce966dc52281251f95f542e51e2847"
+    }
+  ],
+  "version": "v1.3.0",
+  "dependency_versions": {
+    "freebird.non-reference-definitions.finrep": "v1.3.0",
+    "freebird.reference-definitions.shared": "v1.3.0",
+    "freebird.semantic-integrations.shared": "v1.3.0"
+  },
+  "repository_source": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.semantic-integrations.f-05-01",
+    "branch": "v1.3.0",
+    "path": "."
+  },
+  "extracted_from": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.workspace.finrep-all",
+    "branch": "main",
+    "commit": "d4c647d528d5ed63bc58ab8df835f6524355a42e",
+    "path": "modules/freebird.semantic-integrations.f-05-01"
+  },
+  "artefact_paths": "module",
+  "content_source": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.semantic-integrations.f-05-01-ecb",
+    "branch": "v1.0.0",
+    "commit": "9e51bbfb80cdc7e504cea83dbc7f794d6d9f08b4",
+    "path": "."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 2,
+  "smcubes_standard": "2.0",
+  "modules": [
+    {
+      "module_id": "freebird.semantic-integrations.f-05-01",
+      "version": "v1.3.0",
+      "path": ".",
+      "dependency_types": {
+        "references": [
+          "freebird.non-reference-definitions.finrep",
+          "freebird.reference-definitions.shared",
+          "freebird.semantic-integrations.shared"
+        ],
+        "derived_from": []
+      }
+    },
+    {
+      "module_id": "freebird.non-reference-definitions.finrep",
+      "version": "v1.3.0",
+      "source": {
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.non-reference-definitions.finrep",
+        "branch": "v1.3.0",
+        "commit": "54f17d873d78708da25fa502b3e9ff099b66b591",
+        "path": "."
+      }
+    },
+    {
+      "module_id": "freebird.reference-definitions.shared",
+      "version": "v1.3.0",
+      "source": {
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-definitions.shared",
+        "branch": "v1.3.0",
+        "commit": "7dff279229ecbe84f5ff60ba61ce6ea1a0a47d92",
+        "path": "."
+      }
+    },
+    {
+      "module_id": "freebird.semantic-integrations.shared",
+      "version": "v1.3.0",
+      "source": {
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.semantic-integrations.shared",
+        "branch": "v1.3.0",
+        "commit": "68663eaaaae8fe882d0de9e47281322212a209c9",
+        "path": "."
+      }
+    }
+  ]
+}
